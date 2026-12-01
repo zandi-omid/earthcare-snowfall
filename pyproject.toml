@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "earthcare-snowfall"
+version = "0.1.0"
+description = "Profile-preserving EarthCARE–ATMS–ERA5 snowfall collocation and FOV evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.23", "pandas>=1.5", "scipy>=1.9", "h5py>=3.8",
+    "netCDF4>=1.6", "xarray>=2023.1", "pyproj>=3.4",
+    "matplotlib>=3.6", "cartopy>=0.21", "requests>=2.28",
+]
+
+[project.optional-dependencies]
+download = ["cdsapi>=0.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
