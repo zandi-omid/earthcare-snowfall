@@ -1,0 +1,21 @@
+{
+  "max_abs_time_difference_minutes": 60.0,
+  "max_distance_km": 25.0,
+  "context_scans": 50,
+  "store_context": true,
+  "workers": 2,
+  "compression": 2,
+  "ac_tc_dir": "earthcare_data/AC__TC__2B",
+  "noaa_dir": "box_data",
+  "era5_dir": "era5_data",
+  "index": "collocation_datasets/atms_index.sqlite",
+  "output_dir": "collocation_datasets",
+  "quicklooks": false,
+  "fixed_height": {
+    "target_heights_m": [500, 1000],
+    "tolerance_m": 60,
+    "acm_quality_codes": [0],
+    "ac_tc_quality_codes": null,
+    "classification_codes": null
+  }
+}

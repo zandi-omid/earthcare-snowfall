@@ -1,0 +1,19 @@
+# Track only reviewed source and documentation at the project root.
+# Add explicit exceptions when introducing a source subdirectory.
+/*
+!/*.py
+!/*.md
+!/.gitignore
+!/requirements.txt
+!/earthcare_atms_config.json
+!/earthcare_atms_temperature_config.json
+
+# Credentials and generated artifacts remain excluded everywhere.
+**/__pycache__/
+**/*.pyc
+**/*.part
+**/.env*
+**/*token*
+**/*secret*
+**/*credentials*
+**/*auth*.json
